@@ -377,6 +377,12 @@ async function main() {
 main()
   .then(() => process.exit(0))
   .catch((err) => {
+    // A dead token or a GitHub outage must not take the site down: the committed
+    // projects.json is a complete snapshot, so keep it and let the build go on.
+    if (fs.existsSync(OUTPUT_PATH)) {
+      console.warn(`[generateProjects] Fetch failed (${err.status ?? "no status"}: ${err.message}). Keeping existing projects.json.`);
+      process.exit(0);
+    }
     console.error("[generateProjects] Fatal error:", err);
     process.exit(1);
   });
