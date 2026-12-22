@@ -15,7 +15,8 @@ export default function DCProjectsOverview({ selectEntry }: Props) {
         fontSize: 15, lineHeight: 1.65, color: "var(--ink-soft)",
         margin: 0, maxWidth: "64ch", textWrap: "pretty",
       } as React.CSSProperties}>
-        Open-source and portfolio projects organized by category.
+        Open-source and portfolio projects organized by category. Recent work from Bitblitzin Softworks
+        and SipNShip is under Featured and Bitblitzin; those repos are private, so each file links to the live site.
       </p>
 
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(240px, 1fr))", gap: 14 }}>

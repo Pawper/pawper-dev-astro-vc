@@ -1,0 +1,340 @@
+[
+  {
+    "id": "sipnship",
+    "name": "sipnship",
+    "title": "SipNShip",
+    "description": "SipNShip: follow and direct AI coding agents in plain language",
+    "githubURL": "",
+    "webURL": "https://sipnship.dev",
+    "topics": [
+      "TypeScript",
+      "Cloudflare Workers",
+      "MCP",
+      "Claude Code",
+      "CLI",
+      "GitHub API",
+      "Vitest",
+      "Playwright"
+    ],
+    "languages": {
+      "TypeScript": {
+        "percent": "44.3",
+        "color": "#3178c6"
+      },
+      "HTML": {
+        "percent": "23.6",
+        "color": "#e34c26"
+      },
+      "Shell": {
+        "percent": "22.0",
+        "color": "#89e051"
+      },
+      "JavaScript": {
+        "percent": "8.5",
+        "color": "#f1e05a"
+      },
+      "Python": {
+        "percent": "0.9",
+        "color": "#3572A5"
+      },
+      "CSS": {
+        "percent": "0.6",
+        "color": "#663399"
+      }
+    },
+    "readme": "<p>You have agents building your app. SipNShip shows you what they did, explains it in plain words, and gives you a say in what happens next. Technical jargon stays one tap away so you can still talk shop with engineers.</p><h2>What it is</h2><p>A dashboard for a builder who directs AI coding agents but should not need to know CI, specs or git to stay in control. A short morning brief says what landed overnight, what waits on you, and what was stopped and why. A system view reads the project and names what it is made of. A cost view adds up agent time and build minutes. Rules you can read in plain words decide what an agent may do.</p><h2>What I built</h2><ul><li>The product: the builder it serves, the brief, system, cost and rules surfaces, and the words on every screen.</li><li>The free local part: a Claude Code plugin with house rules, hooks that refuse dangerous commands, and a merge queue that batches changes.</li><li>The hosted part: a TypeScript monorepo with a web dashboard, a CLI, an MCP server and a service on Cloudflare Workers, reading GitHub.</li><li>The brand: the coffee-cup-and-rocket wordmark, icons and palette.</li></ul><p>Specified feature by feature and built with coordinated coding agents under the same house rules it ships.</p><h2>Stack</h2><p>TypeScript, Cloudflare Workers, MCP, Claude Code plugin, GitHub API, Vitest, Playwright.</p><h2>Status</h2><p>In development. The site is live with early access sign-up; the local part is free and works with the agent you already use.</p>",
+    "image": "/images/sipnship.webp",
+    "year": "2026",
+    "pushedAt": "2026-12-22T00:00:00Z",
+    "allCommitDates": [],
+    "commitsByLanguage": {},
+    "status": "ongoing",
+    "statusLabel": "In development · early access sign-up",
+    "categories": [
+      "featured",
+      "bitblitzin"
+    ],
+    "stack": "TypeScript",
+    "order": 1,
+    "curated": true
+  },
+  {
+    "id": "drawabit",
+    "name": "drawabit",
+    "title": "Draw A Bit",
+    "description": "Draw A Bit: free drawing practice in the browser, with exercises, references and replays",
+    "githubURL": "",
+    "webURL": "https://drawabit.app",
+    "topics": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Supabase",
+      "Stripe",
+      "Vercel",
+      "Playwright",
+      "Vitest",
+      "Accessibility"
+    ],
+    "languages": {
+      "TypeScript": {
+        "percent": "58.3",
+        "color": "#3178c6"
+      },
+      "JavaScript": {
+        "percent": "31.3",
+        "color": "#f1e05a"
+      },
+      "SQL": {
+        "percent": "6.5",
+        "color": "#336790"
+      },
+      "CSS": {
+        "percent": "3.2",
+        "color": "#663399"
+      },
+      "PowerShell": {
+        "percent": "0.5",
+        "color": "#012456"
+      },
+      "Shell": {
+        "percent": "0.2",
+        "color": "#89e051"
+      }
+    },
+    "readme": "<p>To keep art alive. Short practice every day, free in your browser, with no scores and no streaks.</p><h2>What it is</h2><p>A drawing-practice web app. Pick a timed exercise, draw on the canvas, and replay your strokes afterwards. Browse references from public-domain collections and trace over them. Draw together with friends in a live session, or watch an artist and draw along.</p><h2>What I built</h2><ul><li>The product end to end: the pane workspace, canvas and layers, exercises and continuous mode, the skill grid, the reference browser with trace mode, history and replay with sharing, and real-time collaboration.</li><li>Accounts and plans: email-link sign-in, ad-supported free use, ad-free subscriptions through Stripe, and cross-device sync for Plus.</li><li>The delivery pipeline: feature specs, a tracked board of issues and pull requests, and CI with type checks, Vitest, and Playwright browser tests including axe accessibility checks.</li></ul><p>Built end to end with a Claude Code agentic workflow: 22 feature specs and 850+ tracked issues and pull requests.</p><h2>Stack</h2><p>Next.js, React, TypeScript, Supabase Postgres and Realtime, Stripe, Vercel, Playwright, Vitest.</p><h2>Status</h2><p>Live at drawabit.app.</p>",
+    "image": "/images/drawabit.webp",
+    "year": "2026",
+    "pushedAt": "2026-10-17T00:00:00Z",
+    "allCommitDates": [],
+    "commitsByLanguage": {},
+    "status": "live",
+    "statusLabel": "Live",
+    "categories": [
+      "featured",
+      "bitblitzin"
+    ],
+    "stack": "Next.js",
+    "order": 2,
+    "curated": true
+  },
+  {
+    "id": "bitblitzin",
+    "name": "bitblitzin",
+    "title": "Bitblitzin Softworks",
+    "description": "Bitblitzin Softworks: small apps for getting a little better every day",
+    "githubURL": "",
+    "webURL": "https://bitblitzin.com",
+    "topics": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Vercel",
+      "Brand",
+      "Product Design"
+    ],
+    "languages": {
+      "HTML": {
+        "percent": "52.8",
+        "color": "#e34c26"
+      },
+      "CSS": {
+        "percent": "21.0",
+        "color": "#663399"
+      },
+      "JavaScript": {
+        "percent": "14.4",
+        "color": "#f1e05a"
+      },
+      "Shell": {
+        "percent": "11.8",
+        "color": "#89e051"
+      }
+    },
+    "readme": "<p>Bitsized betterment. Small apps for getting a little better every day, each with a kind, easy place to start, no streaks to lose and nothing that nags.</p><h2>What it is</h2><p>My independent studio, founded in San Francisco in September 2026. Each app takes one small daily practice and makes it easy to begin and easy to repeat: drawing, keeping the shape of your day, or the story you tell yourself about yourself.</p><h2>The apps</h2><ul><li><a href=\"/p/drawabit\">Draw A Bit</a>: drawing practice in the browser. Live.</li><li><a href=\"/p/situated\">Situated</a>: a calm, station-based daily schedule. Web live; watch and phone in development.</li><li><a href=\"/p/zestyzealy\">ZestyZealy</a>: a morning affirmation and an evening retelling. Web live.</li><li><a href=\"/p/bitblitzin-mote\">Bitblitzin Mote</a>: the small guide that appears in every Bitblitzin app.</li><li><a href=\"/p/sipnship\">SipNShip</a>: for builders, the studio's dashboard for directing coding agents. In development.</li></ul><h2>What I built</h2><ul><li>The studio: its idea, name, brand and the way it builds, with short sessions, nothing that nags, and room to grow.</li><li>The site at bitblitzin.com: plain HTML and CSS with no build step, device renders of each app, and a moving background that respects reduced motion. Deployed on Vercel.</li><li>The shared way of working across the apps: spec-driven development, a board per product, CI on self-hosted runners, and coding agents working under house rules.</li></ul><h2>Stack</h2><p>HTML, CSS, JavaScript, Vercel. Each app has its own stack, listed on its own page.</p><h2>Status</h2><p>Founded September 2026. Three apps live on the web, more in development.</p>",
+    "image": "/images/bitblitzin.webp",
+    "year": "2026",
+    "pushedAt": "2026-10-20T00:00:00Z",
+    "allCommitDates": [],
+    "commitsByLanguage": {},
+    "status": "live",
+    "statusLabel": "Founded Sep 2026 · three apps live on the web",
+    "categories": [
+      "featured",
+      "bitblitzin"
+    ],
+    "stack": "HTML / CSS",
+    "order": 3,
+    "curated": true
+  },
+  {
+    "id": "situated",
+    "name": "situated",
+    "title": "Situated",
+    "description": "Situated: a calm, station-based daily schedule for web, watch and phone",
+    "githubURL": "",
+    "webURL": "https://situated.app",
+    "topics": [
+      "Kotlin",
+      "Wear OS",
+      "Android",
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "Playwright",
+      "Vitest"
+    ],
+    "languages": {
+      "Kotlin": {
+        "percent": "52.6",
+        "color": "#A97BFF"
+      },
+      "TypeScript": {
+        "percent": "33.9",
+        "color": "#3178c6"
+      },
+      "Shell": {
+        "percent": "4.7",
+        "color": "#89e051"
+      },
+      "SQL": {
+        "percent": "3.7",
+        "color": "#336790"
+      },
+      "CSS": {
+        "percent": "3.5",
+        "color": "#663399"
+      },
+      "PowerShell": {
+        "percent": "1.6",
+        "color": "#012456"
+      }
+    },
+    "readme": "<p>Right place, right time. A schedule built from stations, the places and modes you return to each day: Work, Fitness, Study, Art, Sleep.</p><h2>What it is</h2><p>A calm time system. The watch gives a soft chime to keep you where you mean to be, and a Red Alert only when you are late. Transit is its own station, so travel between places never counts against you. Other apps can take part; Draw A Bit is the first.</p><h2>What I built</h2><ul><li>The station core: stations and schedule, one-tap check-ins, status, Red Alerts, a public API and webhooks, and the web app with Today, Week and Stations.</li><li>A free web app that works with no account, with Plus sync on sign-in, seasons that follow the calendar, crews, and a weekly station check-up.</li><li>The Wear OS tile, complication and chimes, and the Android companion with places, Bedtime and Focus, both on a shared Kotlin inference engine.</li><li>The connect flow other apps use to report events into a person's stations.</li></ul><p>Specified with Spec Kit and built by coordinated coding agents against the shared Kotlin engine, a Next.js web app and Supabase.</p><h2>Stack</h2><p>Kotlin for Wear OS and Android, Next.js and TypeScript on the web, Supabase, Playwright, Vitest.</p><h2>Status</h2><p>The web app is live at situated.app in an early-access testing program. The Wear OS and Android apps are in development.</p>",
+    "image": "/images/situated.webp",
+    "year": "2026",
+    "pushedAt": "2026-10-18T00:00:00Z",
+    "allCommitDates": [],
+    "commitsByLanguage": {},
+    "status": "ongoing",
+    "statusLabel": "Web live (early access) · watch & phone in development",
+    "categories": [
+      "featured",
+      "bitblitzin"
+    ],
+    "stack": "Kotlin / Next.js",
+    "order": 4,
+    "curated": true
+  },
+  {
+    "id": "zestyzealy",
+    "name": "zestyzealy",
+    "title": "ZestyZealy",
+    "description": "ZestyZealy: a morning affirmation and an evening retelling, with no streaks",
+    "githubURL": "",
+    "webURL": "https://zestyzealy.app",
+    "topics": [
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "Kotlin Multiplatform",
+      "Android",
+      "Vitest",
+      "Vercel"
+    ],
+    "languages": {
+      "TypeScript": {
+        "percent": "41.8",
+        "color": "#3178c6"
+      },
+      "Kotlin": {
+        "percent": "27.6",
+        "color": "#A97BFF"
+      },
+      "JavaScript": {
+        "percent": "18.6",
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "percent": "6.5",
+        "color": "#663399"
+      },
+      "Shell": {
+        "percent": "4.5",
+        "color": "#89e051"
+      },
+      "SQL": {
+        "percent": "1.5",
+        "color": "#336790"
+      }
+    },
+    "readme": "<p>What story do you tell yourself? Two beats a day. In the morning, pick who you are being today and take a challenge to go with it. At night, settle the story of how it went, retell it in a better light, and savor the good before sleep. No streaks, nothing to catch up on.</p><h2>What it is</h2><p>A small daily practice grounded in positive psychology: affirmations drawn from your strengths and what you care about, one real challenge per day, and an evening reflection that reframes the day. Hard days count more.</p><h2>What I built</h2><ul><li>The product: the morning and evening beats, Today, Intention, Reflection and Settings, suggestions from a strengths reading, and the written voice lines.</li><li>Accounts and testing: email sign-in, a Plus tier, an admin area for approving testers and reading feedback.</li><li>A shared Kotlin Multiplatform core so the web app and the Android app run the same rules against the same golden fixtures.</li><li>A connection to Situated, so a morning beat checks you into a station.</li></ul><h2>Stack</h2><p>Next.js, TypeScript, Supabase, Kotlin Multiplatform, Vitest, Vercel.</p><h2>Status</h2><p>Live on the web at zestyzealy.app. The Android app is in development.</p>",
+    "image": "/images/zestyzealy.webp",
+    "year": "2026",
+    "pushedAt": "2026-10-20T00:00:00Z",
+    "allCommitDates": [],
+    "commitsByLanguage": {},
+    "status": "live",
+    "statusLabel": "Live on the web · Android in development",
+    "categories": [
+      "featured",
+      "bitblitzin"
+    ],
+    "stack": "Next.js",
+    "order": 5,
+    "curated": true
+  },
+  {
+    "id": "bitblitzin-mote",
+    "name": "bitblitzin-mote",
+    "title": "Bitblitzin Mote",
+    "description": "Bitblitzin Mote: a small guide that points at the screen and explains it",
+    "githubURL": "",
+    "webURL": "https://sipnship.dev/#mote",
+    "topics": [
+      "JavaScript",
+      "Canvas",
+      "Motion Design",
+      "Accessibility",
+      "Browser Extension",
+      "Vitest"
+    ],
+    "languages": {
+      "JavaScript": {
+        "percent": "69.6",
+        "color": "#f1e05a"
+      },
+      "Shell": {
+        "percent": "25.5",
+        "color": "#89e051"
+      },
+      "HTML": {
+        "percent": "3.0",
+        "color": "#e34c26"
+      },
+      "PowerShell": {
+        "percent": "0.9",
+        "color": "#012456"
+      },
+      "CSS": {
+        "percent": "0.6",
+        "color": "#663399"
+      }
+    },
+    "readme": "<p>The small presence that appears in every Bitblitzin app. It shows rather than tells: it points, pulls a thing forward, zooms out, and says a few words at most. It is not a chatbot.</p><h2>What it is</h2><p>A shared UI module. A product plugs in a mark and a driver; the Mote handles the motion. Ask it what something on screen means, by typing or out loud, and it points at the thing and says what it is in plain words. It asks before it does anything in your name.</p><h2>What I built</h2><ul><li>The canon: the motion studies and the rule for how the Mote moves, asks, offers choices and keeps quiet.</li><li>The module: framework-free, one canvas, with the states as a contract, springs, the pointing line, a bubble typed at reading speed, captions, and reduced motion honoured.</li><li>The harness: the interface a product plugs into, with the Bitblitzin cluster as the reference mark.</li><li>Handoffs and saved guides: Mote apps pass a guide or a request to each other, and a saved guide can play through a product's own pages.</li></ul><h2>Stack</h2><p>Plain JavaScript on canvas, no framework, published as a package the studio's apps install. Vitest.</p><h2>Status</h2><p>The canon, module, harness and handoff are built and in use in SipNShip. A browser extension that plays guides on other websites is in progress.</p>",
+    "image": "/images/bitblitzin-mote.webp",
+    "year": "2026",
+    "pushedAt": "2026-11-24T00:00:00Z",
+    "allCommitDates": [],
+    "commitsByLanguage": {},
+    "status": "ongoing",
+    "statusLabel": "Core built · browser extension in progress",
+    "categories": [
+      "featured",
+      "bitblitzin"
+    ],
+    "stack": "JavaScript",
+    "order": 6,
+    "curated": true
+  }
+]

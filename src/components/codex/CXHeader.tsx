@@ -149,7 +149,7 @@ export default function CXHeader({
             fontSize: 10, letterSpacing: "0.16em", textTransform: "uppercase", color: "black",
             display: "flex", alignItems: "center", gap: 6, paddingRight: 4,
           }}>
-            <span>OPEN TO WORK</span>
+            <span style={{ whiteSpace: "nowrap" }}>OPEN FOR FREELANCE</span>
             <span style={{ opacity: 0.5 }}>/</span>
             <span>{time}</span>
           </div>
@@ -160,8 +160,8 @@ export default function CXHeader({
           overflow: "hidden", display: "none", alignItems: "center", zIndex: 10,
         }}>
           <div className="cx-header-marquee pw-mono">
-            <span>{PROFILE.role}&nbsp;·&nbsp;{PROFILE.location.split(",")[0]}&nbsp;·&nbsp;Open to work&nbsp;·&nbsp;{time}&nbsp;&nbsp;&nbsp;&nbsp;</span>
-            <span>{PROFILE.role}&nbsp;·&nbsp;{PROFILE.location.split(",")[0]}&nbsp;·&nbsp;Open to work&nbsp;·&nbsp;{time}&nbsp;&nbsp;&nbsp;&nbsp;</span>
+            <span>{PROFILE.role}&nbsp;·&nbsp;{PROFILE.location.split(",")[0]}&nbsp;·&nbsp;Available for freelance web development&nbsp;·&nbsp;{time}&nbsp;&nbsp;&nbsp;&nbsp;</span>
+            <span>{PROFILE.role}&nbsp;·&nbsp;{PROFILE.location.split(",")[0]}&nbsp;·&nbsp;Available for freelance web development&nbsp;·&nbsp;{time}&nbsp;&nbsp;&nbsp;&nbsp;</span>
           </div>
         </div>
         {/* Height spacer — keeps the container tall enough for the brief expand zone */}

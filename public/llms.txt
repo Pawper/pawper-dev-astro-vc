@@ -22,7 +22,8 @@
 
 ## Projects
 
-- [/projects/](https://pawper.dev/projects/): All portfolio projects, fetched live from GitHub at build time. Repos tagged `portfolio-project` are included automatically.
+- [/projects/](https://pawper.dev/projects/): All portfolio projects. Public repos tagged `portfolio-project` are fetched from GitHub at build time; recent private work (SipNShip and the Bitblitzin Softworks apps) is described in curated entries that link only to the live sites.
+- [/projects/bitblitzin/](https://pawper.dev/projects/bitblitzin/): Bitblitzin Softworks, Phillip's independent studio, and its apps.
 - [/projects/featured/](https://pawper.dev/projects/featured/): Featured projects.
 - [/p/{id}/](https://pawper.dev/p/pawper-dev-astro-vc/): Individual project pages — language stats, commit history, screenshots, and links.
 

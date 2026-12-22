@@ -22,19 +22,24 @@
     "organization": "Bitblitzin Softworks",
     "period": "2026–Present",
     "category": "employment",
-    "description": "Independent studio making small apps for getting a little better every day: Draw A Bit, live at drawabit.app, and At Station, in development.",
+    "description": "Independent studio, founded September 2026, making small apps for getting a little better every day: Draw A Bit (live), Situated and ZestyZealy (live on the web), the shared Bitblitzin Mote, and SipNShip, a dashboard for directing coding agents (in development).",
     "longDescription": [
       "Draw A Bit (drawabit.app, live): shipped and runs a drawing-practice web app built end to end with a Claude Code agentic workflow: 22 feature specs, 850+ tracked issues and pull requests, and CI with type checks, Vitest, and Playwright tests including axe accessibility checks; in production on Vercel with Supabase Postgres and Realtime for live multi-user sessions, email-link sign-in, and Stripe subscriptions verified with a live purchase and refund.",
-      "At Station (atstation.app, in development): a station-based daily schedule for Wear OS, Android, and the web, specified with Spec Kit and built by coordinated coding agents against a shared Kotlin engine, a Next.js web app, and Supabase.",
+      "Situated (situated.app, web live in early access; Wear OS and Android in development): a station-based daily schedule with check-ins, a public API and webhooks, specified with Spec Kit and built by coordinated coding agents against a shared Kotlin engine, a Next.js web app, and Supabase.",
+      "ZestyZealy (zestyzealy.app, web live; Android in development): a morning affirmation and evening reflection app on Next.js and Supabase, with a shared Kotlin Multiplatform core so the web and Android apps run the same rules.",
+      "Bitblitzin Mote: the small animated guide that appears in every studio app, a framework-free canvas module with a motion canon, reduced-motion support and handoffs between apps.",
+      "SipNShip (sipnship.dev, in development): a plain-language dashboard for directing AI coding agents, with a free Claude Code plugin (house rules, hooks, merge queue) and a hosted TypeScript service, CLI and MCP server on Cloudflare Workers.",
       "More at bitblitzin.com."
     ],
     "featured": true,
     "skills": [
       "Next.js",
+      "TypeScript",
       "Supabase",
       "Stripe",
       "Vercel",
       "Kotlin",
+      "MCP",
       "Spec-Driven Development"
     ]
   },

@@ -1,5 +1,6 @@
 import type { Project, Log, CXCategory } from "../types";
 import projectsData from "./projects.json";
+import curatedProjectsData from "./projects-curated.json";
 import agendaData from "./agenda.json";
 import experiencesData from "./experiences.json";
 import calendarData from "./calendar.json";
@@ -89,7 +90,15 @@ export const PROFILE = {
   resumeUrl: "#resume",
 };
 
-export const PROJECTS: Project[] = projectsData as Project[];
+/** Curated entries come first: hand-written project files for private repos, kept in
+ *  projects-curated.json so the GitHub generator never overwrites them or publishes
+ *  their source. A generated entry with the same id is dropped in favour of the curated one. */
+const _curated = curatedProjectsData as unknown as Project[];
+const _curatedIds = new Set(_curated.map((p) => p.id));
+export const PROJECTS: Project[] = [
+  ..._curated,
+  ...(projectsData as unknown as Project[]).filter((p) => !_curatedIds.has(p.id)),
+];
 
 export const SERVICES: ServiceEntry[] = [
   {
@@ -287,9 +296,16 @@ export function getPrimaryColor(p: Project): string {
 
 export function getProjectsForCategory(catId: string): Project[] {
   const byRecent = (a: Project, b: Project) => b.pushedAt.localeCompare(a.pushedAt);
-  if (!catId || catId === "featured") return PROJECTS.filter((p) => p.categories?.includes("featured")).sort(byRecent);
+  // Entries with an explicit `order` lead, lowest first; the rest follow newest-first.
+  const byOrder = (a: Project, b: Project) => {
+    if (a.order != null && b.order != null) return a.order - b.order;
+    if (a.order != null) return -1;
+    if (b.order != null) return 1;
+    return byRecent(a, b);
+  };
+  if (!catId || catId === "featured") return PROJECTS.filter((p) => p.categories?.includes("featured")).sort(byOrder);
   if (catId === "latest") return [...PROJECTS].sort(byRecent);
-  return PROJECTS.filter((p) => p.categories?.includes(catId)).sort(byRecent);
+  return PROJECTS.filter((p) => p.categories?.includes(catId)).sort(byOrder);
 }
 
 export const LOGS: Log[] = [];

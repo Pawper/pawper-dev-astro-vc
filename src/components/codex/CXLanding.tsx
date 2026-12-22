@@ -1,5 +1,7 @@
 import React from "react";
-import { PROJECTS, LOGS } from "../../data/content";
+import { PROJECTS, LOGS, PROFILE } from "../../data/content";
+import Tap from "../shared/Tap";
+import { soundClick, soundHover } from "../../context/SoundContext";
 import CXQuickLink from "./CXQuickLink";
 import { SubscribePopover } from "./SubscribePopover";
 import { SharePopover } from "./CXModal";
@@ -10,7 +12,7 @@ interface CXLandingProps {
   onEntry: (catId: string, entryId: string) => void;
 }
 
-export default function CXLanding({ onCategory }: CXLandingProps) {
+export default function CXLanding({ onCategory, onEntry }: CXLandingProps) {
   return (
     <div className="pw-page" style={{ position: "relative", height: "100%" }}>
       <CXScrollable
@@ -26,6 +28,45 @@ export default function CXLanding({ onCategory }: CXLandingProps) {
             <h2 className="cx-section-title" style={{ fontSize: 26, fontWeight: 500, margin: "6px 0 0", letterSpacing: -0.4 }}>
               Browse the database — pick a category.
             </h2>
+          </div>
+
+          {/* Availability strip: the one thing a hiring visitor should see first. */}
+          <div className="pw-glass-dim cx-avail-strip" style={{
+            borderRadius: 14, padding: "14px 18px",
+            display: "flex", alignItems: "center", gap: 14, flexWrap: "wrap",
+            borderLeft: "4px solid #f5c130",
+          }}>
+            <span aria-hidden="true" style={{ width: 9, height: 9, borderRadius: 999, background: "var(--acc-green)", boxShadow: "0 0 8px var(--acc-green)", flexShrink: 0 }} />
+            <div style={{ flex: 1, minWidth: 220 }}>
+              <div style={{ fontSize: 15, fontWeight: 600, letterSpacing: -0.2 }}>Available for freelance web development.</div>
+              <div style={{ fontSize: 13, color: "var(--ink-soft)", lineHeight: 1.5, marginTop: 2 }}>
+                Sites, CMS builds, API integrations and custom web apps, with agentic workflows and real craft behind them. Based in San Francisco, remote-friendly.
+              </div>
+            </div>
+            <div className="cx-avail-actions" style={{ display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center" }}>
+              <a href={`mailto:${PROFILE.email}`} className="pw-mono" onClick={soundClick} onMouseEnter={soundHover}
+                style={{ fontSize: 12, letterSpacing: "0.04em", color: "var(--ink)", textDecoration: "underline", textUnderlineOffset: 3 }}>
+                {PROFILE.email}
+              </a>
+              <Tap as="button" onClick={() => { soundClick(); onEntry("contact", "all"); }} onMouseEnter={soundHover}
+                className="pw-mono"
+                style={{
+                  border: "none", cursor: "pointer", borderRadius: 999, padding: "8px 14px",
+                  background: "#f5c130", color: "rgba(0,0,0,0.85)",
+                  fontSize: 11, fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase",
+                }}>
+                Contact ↗
+              </Tap>
+              <Tap as="button" onClick={() => { soundClick(); onEntry("services", "contracting"); }} onMouseEnter={soundHover}
+                className="pw-mono"
+                style={{
+                  border: "1px solid rgba(255,255,255,0.35)", cursor: "pointer", borderRadius: 999, padding: "7px 14px",
+                  background: "transparent", color: "var(--ink)",
+                  fontSize: 11, fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase",
+                }}>
+                Services
+              </Tap>
+            </div>
           </div>
 
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(200px, 1fr))", gap: 14 }}>

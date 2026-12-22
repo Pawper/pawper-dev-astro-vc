@@ -4,6 +4,7 @@ import Tap from "../../shared/Tap";
 import { enhanceProse } from "./proseEnhance";
 import { SidebarTagGroups, SidebarTOC } from "./DCDetailSidebar";
 import CXPill from "../CXPill";
+import CXStatusPill from "../CXStatusPill";
 import { soundClick, soundHover } from "../../../context/SoundContext";
 
 
@@ -115,7 +116,7 @@ export default function DCProject({ id }: DCProjectProps) {
       backgroundColor: swatch,
       ...(!p.image ? { aspectRatio: "16/5", background: `linear-gradient(135deg, ${swatch}, ${swatch}cc 50%, rgba(0,0,0,0.4))` } : {}),
     }}>
-      {p.image && <img src={p.image} alt="" style={{ width: "100%", display: "block" }} />}
+      {p.image && <img src={p.image} alt={`${p.title} screenshot`} style={{ width: "100%", display: "block" }} />}
       {p.webURL && (
         <div style={{
           position: "absolute", inset: 0,
@@ -150,7 +151,8 @@ export default function DCProject({ id }: DCProjectProps) {
       <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
         <div className="pw-eyebrow" style={{ color: "var(--section-deep)" }}>{getStackLabel(p)}</div>
         <h1 style={{ fontSize: 22, fontWeight: 500, letterSpacing: -0.3, lineHeight: 1.2, margin: 0 }}>{p.description}</h1>
-        <div style={{ display: "flex", gap: 12, alignItems: "baseline" }}>
+        <div style={{ display: "flex", gap: 12, alignItems: "baseline", flexWrap: "wrap" }}>
+          <CXStatusPill p={p} size="md" />
           <span className="pw-mono" style={{ fontSize: 12, color: "var(--ink-mute)" }}>{dateStr}</span>
           {readmeWords > 0 && (
             <span className="pw-mono" style={{ fontSize: 12, color: "var(--ink-mute)" }}>
@@ -167,7 +169,7 @@ export default function DCProject({ id }: DCProjectProps) {
               onClick={() => { soundClick(); setTocExpanded(e => !e); }}
               style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: "10px 14px", cursor: "pointer" }}
             >
-              <span className="pw-eyebrow" style={{ color: "var(--acc-blue-deep)" }}>In this readme</span>
+              <span className="pw-eyebrow" style={{ color: "var(--acc-blue-deep)" }}>{p.curated ? "In this file" : "In this readme"}</span>
               <span style={{ display: "flex", alignItems: "center", gap: 6 }}>
                 <span className="pw-mono" style={{ fontSize: 10, color: "var(--ink-mute)" }}>{headings.length}</span>
                 <span style={{ fontSize: 10, color: "var(--ink-mute)", transition: "transform 0.2s", display: "inline-block", transform: tocExpanded ? "rotate(180deg)" : "none" }}>▾</span>
@@ -294,7 +296,7 @@ export function DCProjectSidebar({ id, onOpenSkill, onOpenLanguage, onNavigateTo
         </div>
       )}
 
-      <SidebarTOC headings={headings} label="In this readme" accentColor="var(--acc-blue-deep)" />
+      <SidebarTOC headings={headings} label={p.curated ? "In this file" : "In this readme"} accentColor="var(--acc-blue-deep)" />
     </div>
   );
 }

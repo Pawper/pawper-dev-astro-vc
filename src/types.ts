@@ -16,6 +16,9 @@ export interface Project {
   status: "live" | "archived" | "ongoing";
   categories: string[]; // from README frontmatter — e.g. ["featured", "ai-assisted"]
   stack?: string;       // from README frontmatter — e.g. "Astro", "React"; falls back to detection
+  statusLabel?: string; // human-readable status shown on cards and the detail view, e.g. "Live", "In development"
+  order?: number;       // explicit position in Featured and custom categories; lower first, unordered entries follow by date
+  curated?: boolean;    // hand-written entry from projects-curated.json (no public repo), not generated from GitHub
 }
 
 export interface Log {

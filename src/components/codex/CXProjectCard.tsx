@@ -1,8 +1,9 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import type { Project } from "../../types";
 import CXCard from "./CXCard";
 import { getStackLabel, getPrimaryColor } from "../../data/content";
 import { clampEyebrowColor } from "../../utils/color";
+import CXStatusPill from "./CXStatusPill";
 
 interface CXProjectCardProps {
   p: Project;
@@ -99,7 +100,14 @@ export default function CXProjectCard({ p, index, onClick, mixed = false }: CXPr
       badgeScale={1.25}
       eyebrow={getStackLabel(p)}
       eyebrowColor={eyebrowColor}
-      date={p.pushedAt.slice(0, 10).replace(/-/g, ".")}
+      headerRight={
+        <span style={{ display: "inline-flex", alignItems: "center", gap: 8, minWidth: 0 }}>
+          <CXStatusPill p={p} short style={{ maxWidth: 170 }} />
+          <span className="pw-mono" style={{ fontSize: 10, color: "var(--ink-mute)" }}>
+            {p.pushedAt.slice(0, 10).replace(/-/g, ".")}
+          </span>
+        </span>
+      }
       title={p.description}
       titleSize={18}
       hook={snippet ?? undefined}

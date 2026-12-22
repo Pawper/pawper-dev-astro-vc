@@ -1,8 +1,8 @@
 import rss from '@astrojs/rss';
 import type { APIContext } from 'astro';
-import projectsData from '../../../data/projects.json';
+import { PROJECTS } from '../../../data/content';
 
-const projects = projectsData as Array<{ id: string; name: string; description: string; year: string; categories?: string[] }>;
+const projects = PROJECTS as Array<{ id: string; name: string; description: string; year: string; categories?: string[] }>;
 
 export function getStaticPaths() {
   const categories = [...new Set(projects.flatMap((p) => p.categories ?? []))];

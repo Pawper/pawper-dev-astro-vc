@@ -551,7 +551,7 @@ function ModalFooterButtons({ modal, proj, primaryHex, secondaryHex, isDark, onN
           <SharePopover
             shareUrl={`https://pawper.dev/p/${modal.id}`}
             title={proj.title}
-            num={proj.webURL ? "04" : "03"}
+            num={proj.webURL && proj.githubURL ? "04" : (proj.webURL || proj.githubURL) ? "03" : "02"}
             primaryHex={primaryHex}
             secondaryHex={secondaryHex}
             isDark={isDark}
