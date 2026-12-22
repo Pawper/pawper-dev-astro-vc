@@ -92,12 +92,18 @@ export const PROFILE = {
 
 /** Curated entries come first: hand-written project files for private repos, kept in
  *  projects-curated.json so the GitHub generator never overwrites them or publishes
- *  their source. A generated entry with the same id is dropped in favour of the curated one. */
+ *  their source. A generated entry for the same project (same id, or the repo a curated
+ *  entry stands in for) is dropped, so a private repo tagged portfolio-project never
+ *  shows up twice or leaks its README. */
 const _curated = curatedProjectsData as unknown as Project[];
-const _curatedIds = new Set(_curated.map((p) => p.id));
+const _curatedKeys = new Set(
+  _curated.flatMap((p) => [p.id, p.name, p.repoName].filter(Boolean).map((k) => (k as string).toLowerCase())),
+);
 export const PROJECTS: Project[] = [
   ..._curated,
-  ...(projectsData as unknown as Project[]).filter((p) => !_curatedIds.has(p.id)),
+  ...(projectsData as unknown as Project[]).filter(
+    (p) => !_curatedKeys.has(p.id.toLowerCase()) && !_curatedKeys.has(p.name.toLowerCase()),
+  ),
 ];
 
 export const SERVICES: ServiceEntry[] = [

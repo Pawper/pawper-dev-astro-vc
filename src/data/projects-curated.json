@@ -224,7 +224,8 @@
     ],
     "stack": "Kotlin / Next.js",
     "order": 4,
-    "curated": true
+    "curated": true,
+    "repoName": "stations"
   },
   {
     "id": "zestyzealy",
