@@ -24,7 +24,7 @@
     "category": "employment",
     "description": "Independent studio, founded September 2026, making small apps for getting a little better every day: Draw A Bit (live), Situated and ZestyZealy (live on the web), the shared Bitblitzin Mote, and SipNShip, a dashboard for directing coding agents (in development).",
     "longDescription": [
-      "Draw A Bit (drawabit.app, live): shipped and runs a drawing-practice web app built end to end with a Claude Code agentic workflow: 22 feature specs, 850+ tracked issues and pull requests, and CI with type checks, Vitest, and Playwright tests including axe accessibility checks; in production on Vercel with Supabase Postgres and Realtime for live multi-user sessions, email-link sign-in, and Stripe subscriptions verified with a live purchase and refund.",
+      "Draw A Bit (drawabit.app, live): shipped and runs a drawing-practice web app built end to end with a Claude Code agentic workflow: 22 feature specs, 850+ tracked issues and pull requests, and CI with type checks, Vitest, and Playwright tests including axe accessibility checks; in production on Vercel with Supabase Postgres and Realtime for live multi-user sessions, email-link sign-in, and Stripe subscriptions.",
       "Situated (situated.app, web live in early access; Wear OS and Android in development): a station-based daily schedule with check-ins, a public API and webhooks, specified with Spec Kit and built by coordinated coding agents against a shared Kotlin engine, a Next.js web app, and Supabase.",
       "ZestyZealy (zestyzealy.app, web live; Android in development): a morning affirmation and evening reflection app on Next.js and Supabase, with a shared Kotlin Multiplatform core so the web and Android apps run the same rules.",
       "Bitblitzin Mote: the small animated guide that appears in every studio app, a framework-free canvas module with a motion canon, reduced-motion support and handoffs between apps.",
@@ -45,13 +45,13 @@
   },
   {
     "id": "classic-vacations-architect-2022",
-    "title": "Web Producer (web platform owner)",
+    "title": "Web Producer (WordPress platform owner)",
     "organization": "Classic Vacations",
     "period": "2022–2026",
     "category": "employment",
-    "description": "Owned the WordPress web platform end to end as the sole web resource: content architecture, template system, TBO integration, QA tooling, editor enablement, and the Drupal-to-WordPress modernization.",
+    "description": "Owned the WordPress web platform end to end as the only person on content management: content architecture, template system, TBO integration, QA tooling, editor enablement, and the Drupal-to-WordPress modernization.",
     "longDescription": [
-      "Owned the company's WordPress web platform end to end as the sole web resource: intake, build, QA, launch, updates, access, and documentation. Reported to the VP of Technology & Operations and drove adoption of platform, reporting, and workflow recommendations with leadership.",
+      "Owned the company's WordPress web platform end to end as the only person on content management: intake, build, QA, launch, updates, access, and documentation. Reported to the VP of Technology & Operations and drove adoption of platform, reporting, and workflow recommendations with leadership.",
       "Designed the content architecture for the company's product content (custom post types, taxonomies, and relational content models for destinations, hotels, and itineraries) and the reusable template system that publishes thousands of structured pages from it.",
       "Guided and supervised the work of 6+ distributed content contributors across Marketing and Solutions for four years: set priorities and publishing standards, assigned and reviewed page work, trained the editors, and wrote the process documentation, so day-to-day publishing no longer waited on a developer.",
       "Designed the TBO integration layer: third-party property data imported through a custom UI, a live JSON store, and per-field source toggles, so editors could switch between internal and partner content without a developer and without manual re-entry.",

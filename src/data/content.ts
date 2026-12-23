@@ -113,7 +113,7 @@ export const SERVICES: ServiceEntry[] = [
     kicker: "Full-time roles",
     desc: "Seeking web production and CMS operations roles — structured content, publishing workflows, web QA, documentation, and stakeholder enablement — at mission-aligned organizations building something exciting.",
     body: [
-      "Seeking a web production / CMS operations role where the work rewards care: accurate publishing, clear intake, structured templates, QA before launch, documentation, and steady support for marketing and content partners. Twelve years of progressive technical ownership at Classic Vacations — from Product Ops QA and reporting infrastructure to sole architect of a WordPress content platform supporting thousands of templated pages and 6+ editors.",
+      "Seeking a web production / CMS operations role where the work rewards care: accurate publishing, clear intake, structured templates, QA before launch, documentation, and steady support for marketing and content partners. Twelve years of progressive technical ownership at Classic Vacations — from Product Ops QA and reporting infrastructure to WordPress platform owner and the only person on content management, supporting thousands of templated pages and 6+ editors.",
       "Open to mission-aligned organizations building something exciting — with particular interest in agentic AI systems, platform architecture, and the question of how technology can be designed for human flourishing rather than against it. AI and automation are workflow multipliers, not a substitute for judgment or review.",
     ],
     endorsements: [],
